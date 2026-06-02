@@ -1,0 +1,59 @@
+[2m7:32:42 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mTHREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[2m7:34:13 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m7:34:13 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m7:34:20 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m7:34:51 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mWrongDocumentError[22m: The root document of this element is not valid for pointer lock.
+[39m
+[2m8:13:33 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mWrongDocumentError[22m: The root document of this element is not valid for pointer lock.
+[39m
+[2m8:13:42 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m8:13:43 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m8:13:48 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m8:13:48 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m8:13:48 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m8:13:49 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m8:13:49 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mUnknownError[22m: If you see this error we have a bug. Please report this bug to chromium.
+[39m
+[2m8:19:15 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: this.startSingleplayer is not a function
+[39m > HTMLButtonElement.<anonymous> src/game/Game.ts:212:106
+    210 |  
+    211 |      this.mustFind<HTMLButtonElement>('[data-action="create"]').addEventListener('click', () => this.createLobby());
+    212 |  ...tion="singleplayer"]').addEventListener('click', () => this.startSingleplayer());
+        |                                                                 ^
+    213 |      this.mustFind<HTMLButtonElement>('[data-action="customize"]').addEventListener('click', () => this.renderCustomiz...
+    214 |      this.mustFind<HTMLFormElement>('.join-form').addEventListener('submit', (event) => {
+
+[2m8:22:47 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/style.css. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m8:22:47 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/style.css. This could be due to syntax errors or importing non-existent modules. (see errors above)
+node:internal/fs/watchers:321
+    const error = new UVException({
+                  ^
+
+Error: EBUSY: resource busy or locked, watch 'C:\Users\brade\OneDrive\Documents\game\public\audio\sfx\reload-rifle.wav'
+    at FSWatcher.<computed> (node:internal/fs/watchers:321:19)
+    at Object.watch (node:fs:2548:36)
+    at createFsWatchInstance (file:///C:/Users/brade/OneDrive/Documents/game/node_modules/vite/dist/node/chunks/node.js:8502:16)
+    at setFsWatchListener (file:///C:/Users/brade/OneDrive/Documents/game/node_modules/vite/dist/node/chunks/node.js:8544:14)
+    at NodeFsHandler._watchWithNodeFs (file:///C:/Users/brade/OneDrive/Documents/game/node_modules/vite/dist/node/chunks/node.js:8658:20)
+    at NodeFsHandler._handleFile (file:///C:/Users/brade/OneDrive/Documents/game/node_modules/vite/dist/node/chunks/node.js:8702:24)
+    at NodeFsHandler._addToNodeFs (file:///C:/Users/brade/OneDrive/Documents/game/node_modules/vite/dist/node/chunks/node.js:8876:26)
+Emitted 'error' event on FSWatcher instance at:
+    at FSWatcher._handleError (file:///C:/Users/brade/OneDrive/Documents/game/node_modules/vite/dist/node/chunks/node.js:9675:146)
+    at NodeFsHandler._addToNodeFs (file:///C:/Users/brade/OneDrive/Documents/game/node_modules/vite/dist/node/chunks/node.js:8881:18) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'C:\\Users\\brade\\OneDrive\\Documents\\game\\public\\audio\\sfx\\reload-rifle.wav',
+  filename: 'C:\\Users\\brade\\OneDrive\\Documents\\game\\public\\audio\\sfx\\reload-rifle.wav'
+}
+
+Node.js v24.16.0
